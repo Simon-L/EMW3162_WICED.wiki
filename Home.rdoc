@@ -4,11 +4,11 @@ I normally don't explain things too much in detail, so if anybody has questions 
 
 Here we go...
 
-This project was made as https://github.com/willemwouters/EMW3162 as a beginning.
-I edited a lot of Makefile to make sure the WICED_SRC sources are compiled as library.
-I export all the stuff i need in the buildprocess to WICED_BIN.
+This project was made as https://github.com/willemwouters/EMW3162 as a beginning.<br />
+I edited a lot of Makefile to make sure the WICED_SRC sources are compiled as library.<br />
+I export all the stuff i need in the buildprocess to WICED_BIN.<br /><br />
 
-Copied the AP-STA app sources from WICED_SRC/apps to projects/ap-sta 
-And created a Makefile that compiles the sources and links them against the WICED_BIN libraries
+Copied the AP-STA app sources from WICED_SRC/apps to projects/ap-sta <br />
+And created a Makefile that compiles the sources and links them against the WICED_BIN libraries<br /><br />
 
 Flash the stuff, and your WiFi AP is born
