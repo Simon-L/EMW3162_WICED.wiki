@@ -1,1 +1,5 @@
- 
+First, this is my first attempt to write a manual.
+
+I normally don't explain things too much in detail, so if anybody has questions or issues please contact me.
+
+Here we go...
