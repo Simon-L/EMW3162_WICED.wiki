@@ -9,7 +9,8 @@ I gave up and try something else.
 I forked the sources from https://github.com/CullenMoMullen/bcm-wiced-sdk. Who probably downloaded the sources from broadcom WICED sdk. I honestly dont know. <Br /><br />
 
 I found that the BCM943362WCD4 uses also an STM32F205(STM32F215 but who cares)
-First I tried to compile the wiced sources and flashed it. But the thing would just not boot. :disappointed: 
+First I tried to compile the wiced sources. Yeahhh it compiled :) <br />
+Flashed it. But the thing would just not boot. :disappointed: 
 <br /><br />
 
 #### YEAAHHH
