@@ -1,6 +1,6 @@
 You need to create 3 binary files, Bootloader, DCT, project <br /><br />
 
-## Bootloader and DCT:  <br />
+#### Bootloader and DCT:  <br />
 Go into WICED_SRC.  <br />
 Execute build.sh(or "make EMW3162-FreeRTOS-LwIP")  <br />
 This will compile the binaries and copy them to WICED_BIN/bin  <br />  <br />
