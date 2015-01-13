@@ -1,22 +1,25 @@
+#### Intial attempts
 First i spend many hours to make the original MXChip libraries to work with GNU GCC. I even recompiled GCC libc.a to make it compatible with the short wchar warnings.
 I tried to implement lowlevel missing references from the KEIL compiler, no luck.
 
 I gave up and try something else.
 <Br /><br /><br />
 
+#### Almost there
 I forked the sources from https://github.com/CullenMoMullen/bcm-wiced-sdk. Who probably downloaded the sources from broadcom WICED sdk. I honestly dont know. <Br /><br />
 
 I found that the BCM943362WCD4 uses also an STM32F205(STM32F215 but who cares)
 First I tried to compile the wiced sources and flashed it. But the thing would just not boot. :disappointed: 
 <br /><br />
 
+#### YEAAHHH
 Somebody at seeedstudio suggested to check the pinout for the power enable pin. That was completely different than the mxchip pinout. <br /><br />
 
 After a google I ended up at: https://github.com/MXCHIP/MICO/blob/master/Platform/EMW3162/platform.c
 I copied the pinout for the WIFI chip to the WICED sources, gave it a spin and the WiFi ap was alive :smile: 
 <br /><br />
-Small recap:
-My changes:
+
+#### Changes
 I copied from the MICO:
 
 	/* Wi-Fi control pins. Used by WICED/platform/MCU/wwd_platform_common.c
