@@ -1,14 +1,14 @@
-First, this is my first attempt to write a manual.
+First, this is my first attempt to write a manual. <br /><br />
 
 I normally don't explain things too much in detail, so if anybody has questions or issues please contact me.
-
+<br /><br />
 Here we go...
 
 #### My setup:
-Linux debian 7(on the unstable repositories)
-ARM GNU GCC 4.9-2014-q4-major (https://launchpad.net/gcc-arm-embedded)
-Buspirate v3.6 latest firmware
-OpenOCD (i got no clew :P)
+Linux debian 7(on the unstable repositories)<br />
+ARM GNU GCC 4.9-2014-q4-major (https://launchpad.net/gcc-arm-embedded)<br />
+Buspirate v3.6 latest firmware<br />
+OpenOCD (i got no clew :P)<br />
 
 #### Status:
 This project was made as https://github.com/willemwouters/EMW3162 as a beginning.<br />
