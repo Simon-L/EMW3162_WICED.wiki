@@ -6,17 +6,15 @@ out.bin should be flashed at 0x8008000 <br />
 To flash my EMW3162 I use a buspirate (available at seeedstudio). <br />
 Update the firmware of the buspirate so it supports JTAG.<br /><br />
 
-Hook the buspirate via JTAG to EMW3162.<br />
-Pinout:<br />
-http://umeahackerspace.se/wp-content/uploads/2013/03/buspirate_serial_pinout_connections_by_sparkfun-800x392.png<br /><br />
+I did flashed it a couple of times via the buspirate, but this was very hard. The missing NJRST is a big problem. Just buy a JLINK via china for +/- 15$.<br />
 
 Download openocd (opensource jtag flash tool) <br />
-I added a buspirate config file for openocd in the projects dir. <br /> <br />
+I added a buspirate and jlink config file for openocd in the projects dir. <br /> <br />
 
 In the projects/ap-sta is a Makefile which included the flash command. <br /> ELF files already hold the correct offset to flash these binaries. If you stripped them you should use an offset<br />
 
-    sudo openocd -f ./bus.cfg -c "init" -c "halt" -c "flash write_image erase bootloader.stripped.elf"  -c shutdown 
+    sudo openocd -f ./jlink.cfg -c "init" -c "halt" -c "flash write_image erase bootloader.stripped.elf"  -c shutdown 
 
-    sudo openocd -f ./bus.cfg -c "init" -c "halt" -c "flash write_image erase DCT.stripped.elf" -c shutdown
+    sudo openocd -f ./jlink.cfg -c "init" -c "halt" -c "flash write_image erase DCT.stripped.elf" -c shutdown
 
-    sudo openocd -f ./bus.cfg -c "init" -c "halt" -c "flash write_image erase out.stripped.elf" -c shutdown
+    sudo openocd -f ./jlink.cfg -c "init" -c "halt" -c "flash write_image erase out.stripped.elf" -c shutdown
