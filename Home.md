@@ -7,7 +7,7 @@ Here we go...
 #### My setup:
 Linux debian 7(on the unstable repositories)<br />
 ARM GNU GCC  /WICED_SRC/tools/ARM_GNU/bin/Linux64 <br />
-Buspirate v3.6 latest firmware<br />
+JLink v8 JTAG programmer, used to be Buspirate v3.6 latest firmware<br />
 OpenOCD (i got no clew :P)<br />
 
 #### Status:
