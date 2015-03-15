@@ -13,7 +13,11 @@ I did flashed it a couple of times via the buspirate, but this was very hard. Th
 Download openocd (opensource jtag flash tool) <br />
 I added a buspirate and jlink config file for openocd in the projects dir. <br /> <br />
 
-In the projects/ap-sta is a Makefile which included the flash command. <br /> ELF files already hold the correct offset to flash these binaries. If you stripped them you should use an offset<br />
+In the /projects folder is a Makefile.common which included the flash command. <br /> ELF files already hold the correct offset to flash these binaries. If you stripped them you should use an offset<br />
+
+For JLINK: make download
+For buspirate: make download_bus
+
 
     sudo openocd -f ./jlink.cfg -c "init" -c "halt" -c "flash write_image erase bootloader.stripped.elf"  -c shutdown 
 
