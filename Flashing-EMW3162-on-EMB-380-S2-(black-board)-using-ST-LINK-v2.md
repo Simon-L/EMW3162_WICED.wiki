@@ -16,6 +16,9 @@ SWDIO <-> SWDIO
 SWCLK <-> SWCLK  
 GND <-> GND  
 
+I added `stlinkv2.cfg` in some projects, it contains the commands for OpenOCD taken from MXCHIP files:  
+<https://github.com/Simon-L/EMW3162_WICED/blob/master/projects/examples/udp_receive/stlinkv2.cfg>  
+
 In my experience, I keep having an error about incorrect JTAG values:
 ```
 Error: jtag status contains invalid mode value - communication failure
